@@ -1,0 +1,28 @@
+{
+  "name": "trajectory-kinematics",
+  "version": "1.2.0",
+  "author": "Talia Roth",
+  "description": "Drag-free projectile motion: range, apex, time of flight and position/velocity sampling.",
+  "keywords": [
+    "physics",
+    "projectile",
+    "ballistics",
+    "kinematics",
+    "trajectory"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
